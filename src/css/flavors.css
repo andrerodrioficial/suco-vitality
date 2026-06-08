@@ -1,0 +1,207 @@
+/* Flavors Section Variables & Base */
+.flavors-section {
+  width: 100%;
+  background-color: var(--neutral-50);
+  padding: 128px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  position: relative;
+  overflow: hidden; /* Mantém horizontal scroll seguro */
+}
+
+/* Header */
+.flavors-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  max-width: 942px;
+}
+
+.flavors-tag {
+  background-color: var(--primary-100);
+  border: 2px solid var(--primary-200);
+  color: var(--primary-600);
+  padding: 8px 12px;
+  border-radius: 12px;
+  font-family: var(--font-family-base);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flavors-title {
+  font-family: var(--font-family-heading);
+  font-size: 56px;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--neutral-900);
+}
+
+/* 
+  Carousel Mask & Container
+  Quebra as margens de 80px da section para tocar a borda da tela
+*/
+.flavors-carousel-mask {
+  width: calc(100% + 160px); /* Compensa 80px esq + 80px dir */
+  margin-left: -80px;
+  margin-right: -80px;
+  overflow: hidden; /* IMPORTANT: Hide the track outside the mask */
+  
+  /* Gradiente esfumaçado nas pontas */
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+
+.flavors-carousel {
+  display: flex;
+  width: max-content; /* Permite que a trilha estique o quanto precisar */
+  cursor: grab;
+  will-change: transform; /* Dica para GPU acelerar o movimento */
+  padding-bottom: 24px;
+}
+
+.flavors-carousel.is-dragging {
+  cursor: grabbing;
+}
+
+.flavors-carousel::-webkit-scrollbar {
+  display: none; /* Safari and Chrome */
+}
+
+/* Set de cards (Clone para loop) */
+.flavor-set {
+  display: flex;
+  gap: 24px;
+  flex-shrink: 0;
+  padding-right: 24px; /* O gap exato entre o último card do set e o primeiro do próximo */
+}
+
+/* Individual Card */
+.flavor-card {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 302px;
+  flex-shrink: 0;
+}
+
+.flavor-video-wrapper {
+  width: 100%;
+  height: 400px;
+  border-radius: 36px;
+  overflow: hidden;
+  position: relative;
+  background-color: var(--neutral-200); 
+}
+
+.flavor-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.flavor-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.flavor-name {
+  font-family: var(--font-family-base);
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--primary-600);
+  line-height: 1;
+}
+
+.flavor-divider {
+  border: none;
+  border-top: 2px solid var(--neutral-200);
+  width: 100%;
+  margin: 0;
+}
+
+.flavor-subtitle {
+  font-family: var(--font-family-base);
+  font-size: 32px;
+  font-weight: 500;
+  color: var(--neutral-900);
+  line-height: 1.2;
+}
+
+.flavor-text {
+  font-family: var(--font-family-base);
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--neutral-600);
+  line-height: 1.4;
+}
+
+/* -----------------------------
+   Responsividade
+----------------------------- */
+
+/* Tablet (1024px) */
+@media (max-width: 1024px) {
+  .flavors-section {
+    padding: 96px 64px;
+  }
+  .flavors-title {
+    font-size: 48px;
+  }
+  .flavors-carousel-mask {
+    width: calc(100% + 128px); /* 64px esq + 64px dir */
+    margin-left: -64px;
+    margin-right: -64px;
+  }
+}
+
+/* Mobile (768px) */
+@media (max-width: 768px) {
+  .flavors-section {
+    padding: 80px 16px;
+    gap: 40px;
+  }
+  
+  .flavors-title {
+    font-size: 32px;
+  }
+
+  .flavors-carousel-mask {
+    width: calc(100% + 32px); /* 16px esq + 16px dir */
+    margin-left: -16px;
+    margin-right: -16px;
+    /* Ajustando o gradiente para telas menores */
+    mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+    -webkit-mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+  }
+  
+  .flavor-set {
+    gap: 16px;
+    padding-right: 16px;
+  }
+
+  .flavor-card {
+    width: 280px;
+    gap: 24px;
+  }
+
+  .flavor-video-wrapper {
+    height: 360px;
+    border-radius: 24px;
+  }
+
+  .flavor-name {
+    font-size: 20px;
+  }
+
+  .flavor-subtitle {
+    font-size: 24px;
+  }
+}

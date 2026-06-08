@@ -1,0 +1,80 @@
+---
+import { Image } from 'astro:assets';
+import '../css/benefits.css';
+
+import imgPerson1 from '../../Assets/Imagens/ChatGPT Image 4 de jun. de 2026, 11_14_25.png';
+import imgPerson2 from '../../Assets/Imagens/ChatGPT Image 4 de jun. de 2026, 11_16_21.png';
+import imgPerson3 from '../../Assets/Imagens/ChatGPT Image 4 de jun. de 2026, 11_42_10.png';
+import imgPerson4 from '../../Assets/Imagens/ChatGPT Image 4 de jun. de 2026, 11_47_55.png';
+import logoSymbol from '../../Assets/Imagens/Simbolo.svg';
+
+---
+
+<section class="benefits-section" id="beneficios">
+  <div class="benefits-container">
+    
+    <div class="benefits-header">
+      <span class="benefits-tag">Feito para sua rotina</span>
+      <h2 class="benefits-title">Vitality é para quem quer beber fruta de verdade sem abrir mão da praticidade.</h2>
+    </div>
+
+    <div class="benefits-grid">
+      <!-- Card 1 -->
+      <div class="benefit-card">
+        <div class="benefit-img-wrapper">
+          <Image src={imgPerson1} alt="Pessoa trocando refrigerante" class="benefit-img" />
+        </div>
+        <div class="benefit-card-content">
+          <h3 class="benefit-card-title">Quer largar o refrigerante</h3>
+          <p class="benefit-card-text">Troque o excesso por fruta real, frescor e sabor leve no copo.</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="benefit-card">
+        <div class="benefit-img-wrapper">
+          <Image src={imgPerson2} alt="Homem buscando energia" class="benefit-img" />
+        </div>
+        <div class="benefit-card-content">
+          <h3 class="benefit-card-title">Busca energia leve</h3>
+          <p class="benefit-card-text">Abacaxi, Manga e Banana dão energia leve para manhãs corridas.</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="benefit-card">
+        <div class="benefit-img-wrapper">
+          <Image src={imgPerson3} alt="Mulher buscando sabor natural" class="benefit-img" />
+        </div>
+        <div class="benefit-card-content">
+          <h3 class="benefit-card-title">Não quer sabor artificial</h3>
+          <p class="benefit-card-text">Cor, textura e perfume de fruta. Nada de sabor artificial.</p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="benefit-card">
+        <div class="benefit-img-wrapper">
+          <Image src={imgPerson4} alt="Mulher provando variedade" class="benefit-img" />
+        </div>
+        <div class="benefit-card-content">
+          <h3 class="benefit-card-title">Ama variedade</h3>
+          <p class="benefit-card-text">Cinco sabores para alternar a semana sem cair na mesmice.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="benefits-banner">
+      <Image src={logoSymbol} alt="" class="banner-watermark" />
+      
+      <div class="banner-content">
+        <h3 class="banner-title">Vitality não é só um suco bonito na geladeira.</h3>
+        <p class="banner-text">É para escolher sabor, leveza e fruta de verdade em qualquer momento do dia.</p>
+        <a href="#comprar" class="banner-cta">Quero meu Vitality</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script src="../js/benefits.js"></script>

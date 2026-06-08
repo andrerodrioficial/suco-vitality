@@ -1,0 +1,37 @@
+---
+import { Image } from 'astro:assets';
+import bgImage from '../../Assets/Imagens/magnific__remova-as-latas-deixe-apenas-as-frutas-e-a-parte-d__43565.jpeg';
+import imgLogo from '../../Assets/Imagens/logo.png';
+import '../css/hero.css';
+import Navbar from './Navbar.astro';
+---
+
+<section class="hero-section" id="hero">
+  <div class="hero-bg">
+    <Image src={bgImage} alt="Frutas Fundo" class="hero-bg-img" />
+  </div>
+
+  <div class="hero-container">
+    <div class="hero-content">
+      <div class="hero-tags gsap-reveal">
+        <span class="tag">100% natural</span>
+        <span class="tag">Sem açúcar</span>
+        <span class="tag">5 sabores</span>
+      </div>
+      
+      <h1 class="hero-title gsap-reveal">
+        Cinco sabores de fruta de verdade para transformar sua sede em vontade.
+      </h1>
+      
+      <p class="hero-subtitle gsap-reveal">
+        Abacaxi, Côco, Manga, Banana e Morango: prontos para gelar, abrir e sentir fruta de verdade em cada gole.
+      </p>
+      
+      <div class="gsap-reveal hero-cta-wrapper">
+        <a href="#provar" class="hero-cta">Quero provar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="../js/hero.js"></script>

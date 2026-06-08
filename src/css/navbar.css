@@ -1,0 +1,81 @@
+/* Navbar Styles */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 80px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background-color: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  height: 40px;
+}
+
+.navbar-logo a {
+  height: 100%;
+  display: block;
+}
+
+.logo-img {
+  height: 100%;
+  width: auto;
+}
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-btn {
+  font-family: var(--font-family-base);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1;
+  padding: 8px 20px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.nav-btn-outline {
+  background-color: var(--neutral-50);
+  border: 2px solid var(--neutral-300);
+  color: var(--neutral-600);
+}
+
+.nav-btn-outline:hover {
+  background-color: var(--neutral-100);
+}
+
+.nav-btn-primary {
+  background-color: var(--primary-100);
+  border: 2px solid var(--primary-200);
+  color: var(--primary-600);
+}
+
+.nav-btn-primary:hover {
+  background-color: var(--primary-200);
+}
+
+/* Responsividade Mobile e Tablet */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 16px 24px;
+    justify-content: center;
+  }
+  .navbar-menu {
+    display: none; /* Em mobile, normalmente teríamos um menu hamburger, mas por enquanto escondemos ou reduzimos */
+  }
+}

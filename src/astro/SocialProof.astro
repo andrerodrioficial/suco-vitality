@@ -1,0 +1,49 @@
+---
+import { Image } from 'astro:assets';
+import '../css/social-proof.css';
+
+import imgLarissa from '../../Assets/Imagens/magnific__agora-uma-ruiva-tomando-o-de-abacaxi-na-latinha-du__43569.png';
+import imgBruna from '../../Assets/Imagens/magnific__faa-essa-mulher-na-praia-sorrindo-e-tomando-o-suco__43568.png';
+import imgCaio from '../../Assets/Imagens/magnific__agora-um-homem-fitness-musculoso-tomando-o-de-bana__43570.jpeg';
+
+const testimonials = [
+  {
+    image: imgLarissa,
+    quote: '"O de Abacaxi virou meu suco da manhã. É refrescante, não pesa e tem gosto de fruta madura de verdade."',
+    author: 'Larissa Nunes, 22 · Recife, PE'
+  },
+  {
+    image: imgBruna,
+    quote: '"Eu compro o combo porque cada dia pede um sabor. Côco no calor, Manga à tarde e Morango quando quero algo mais vibrante."',
+    author: 'Bruna Carvalho, 28 · Goiânia, GO'
+  },
+  {
+    image: imgCaio,
+    quote: 'Banana me salva antes do treino. É cremosa, sustenta bem e parece smoothie, só que pronto para beber.',
+    author: 'Caio Almeida, 35 · Florianópolis, SC'
+  }
+];
+---
+
+<section class="social-proof-section" id="social-proof">
+  <div class="social-proof-container">
+    <div class="social-proof-header">
+      <span class="social-proof-tag">Quem prova entende:</span>
+      <h2 class="social-proof-title">Gente que colocou Vitality na rotina.</h2>
+    </div>
+
+    <div class="social-proof-list">
+      {testimonials.map(t => (
+        <div class="testimonial-card">
+          <div class="testimonial-image-wrapper">
+            <Image src={t.image} alt={t.author} class="testimonial-image" />
+          </div>
+          <div class="testimonial-content">
+            <p class="testimonial-quote">{t.quote}</p>
+            <p class="testimonial-author">{t.author}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

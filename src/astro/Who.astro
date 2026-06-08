@@ -1,0 +1,50 @@
+---
+import { Image } from 'astro:assets';
+import '../css/who.css';
+
+import imgSad from '../../Assets/Imagens/magnific__quero-um-homem-loiro-triste-sentada-no-cho-de-um-s__43566.jpeg';
+import imgHappy from '../../Assets/Imagens/magnific__quero-uma-mulher-negra-muito-feliz-em-um-supermerc__43567.jpeg';
+---
+
+<section class="who-section" id="quem-somos">
+  <div class="who-container">
+    <div class="who-header">
+      <span class="who-tag">Feito para sua rotina</span>
+      <h2 class="who-title">Vitality é para quem quer beber fruta de verdade sem abrir mão da praticidade.</h2>
+    </div>
+
+    <div class="who-comparison">
+      <!-- Coluna: Suco comum -->
+      <div class="who-column">
+        <div class="who-image-wrapper">
+          <Image src={imgSad} alt="Homem triste no mercado" class="who-image" />
+        </div>
+        <div class="who-details">
+          <h3 class="who-col-title">Suco comum de mercado</h3>
+          <div class="who-tags-list">
+            <span class="who-item-tag">Pouca fruta</span>
+            <span class="who-item-tag">Tristeza</span>
+            <span class="who-item-tag">Açúcar demais</span>
+          </div>
+          <a href="#" class="who-cta who-cta-red">Escolher Ser Triste</a>
+        </div>
+      </div>
+
+      <!-- Coluna: Vitality -->
+      <div class="who-column">
+        <div class="who-image-wrapper">
+          <Image src={imgHappy} alt="Mulher feliz no mercado" class="who-image" />
+        </div>
+        <div class="who-details">
+          <h3 class="who-col-title">Com Vitality</h3>
+          <div class="who-tags-list">
+            <span class="who-item-tag">Fruta real</span>
+            <span class="who-item-tag">Alegria</span>
+            <span class="who-item-tag">Mais leve</span>
+          </div>
+          <a href="#provar" class="who-cta who-cta-green">Escolher Vitality</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,107 @@
+/* FAQ Section */
+.faq-section {
+  width: 100%;
+  background-color: var(--neutral-50);
+  padding: 128px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+  overflow: hidden;
+}
+
+.faq-title {
+  font-family: 'Gelica', sans-serif;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 1.2;
+  color: var(--neutral-900);
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 16px;
+}
+
+/* Carousel Mask and Layout */
+.faq-carousel-mask {
+  width: calc(100% + 160px); /* Compensa 80px esq + 80px dir */
+  margin-left: -80px;
+  margin-right: -80px;
+  overflow: hidden;
+  
+  /* Gradiente esfumaçado nas pontas */
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  
+  cursor: grab;
+}
+
+.faq-carousel-mask:active {
+  cursor: grabbing;
+}
+
+.faq-carousel {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.faq-carousel.is-dragging {
+  /* Impede seleção de texto enquanto arrasta */
+  user-select: none;
+}
+
+.faq-set {
+  display: flex;
+  gap: 24px;
+  padding-left: 24px;
+}
+
+/* FAQ Item Card */
+.faq-item {
+  width: 240px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex-shrink: 0;
+}
+
+.faq-number {
+  font-family: 'Gelica', sans-serif;
+  font-weight: 500;
+  font-size: 48px;
+  color: var(--primary-600);
+  line-height: 1;
+}
+
+.faq-question {
+  font-family: 'Gelasio', serif;
+  font-weight: 600;
+  font-size: 24px;
+  color: var(--neutral-900);
+  line-height: 1.2;
+}
+
+.faq-answer {
+  font-family: 'Gelasio', serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: var(--neutral-600);
+  line-height: 1.4;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .faq-section {
+    padding: 64px 24px;
+  }
+  
+  .faq-carousel-mask {
+    width: calc(100% + 48px);
+    margin-left: -24px;
+    margin-right: -24px;
+  }
+  
+  .faq-title {
+    font-size: 32px;
+  }
+}

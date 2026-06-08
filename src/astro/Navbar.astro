@@ -1,0 +1,18 @@
+---
+import { Image } from 'astro:assets';
+import logoImage from '../../Assets/Imagens/Logo.svg';
+import '../css/navbar.css';
+---
+
+<nav class="navbar" id="navbar">
+  <div class="navbar-logo">
+    <a href="#" aria-label="Voltar ao topo">
+      <Image src={logoImage} alt="Vitality Logo" class="logo-img" />
+    </a>
+  </div>
+  
+  <div class="navbar-menu">
+    <a href="#sabores" class="nav-btn nav-btn-outline">Ver sabores</a>
+    <a href="#comprar" class="nav-btn nav-btn-primary">Comprar combo</a>
+  </div>
+</nav>

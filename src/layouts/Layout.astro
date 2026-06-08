@@ -1,0 +1,21 @@
+---
+import '../css/global.css';
+---
+
+<!doctype html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Vitality - Energize seu dia com sucos naturais</title>
+		<meta name="description" content="Descubra o frescor da natureza com nossos sucos 100% naturais. Rico em vitaminas e cheio de sabor, o Suco Vitality foi criado para transformar o seu dia a dia." />
+		<link rel="icon" type="image/svg+xml" href="/Assets/Logo.svg" />
+		<!-- GSAP & ScrollTrigger -->
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" is:inline></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" is:inline></script>
+	</head>
+	<body>
+		<slot />
+		<script src="../js/global-animations.js"></script>
+	</body>
+</html>

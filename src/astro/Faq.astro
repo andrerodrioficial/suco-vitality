@@ -1,0 +1,87 @@
+---
+import '../css/faq.css';
+
+const faqs = [
+  {
+    number: "01",
+    question: "Os sucos têm açúcar adicionado?",
+    answer: "Não. A doçura vem da própria fruta, com sabor equilibrado e sem aquele excesso artificial."
+  },
+  {
+    number: "02",
+    question: "Qual sabor combina comigo?",
+    answer: "Abacaxi refresca, Côco hidrata, Manga encorpa, Banana sustenta e Morango entrega frescor vibrante."
+  },
+  {
+    number: "03",
+    question: "Quando tomar Vitality?",
+    answer: "No café da manhã, no pós-treino, no lanche da tarde ou sempre que bater vontade de algo leve."
+  },
+  {
+    number: "04",
+    question: "Posso pedir o combo completo?",
+    answer: "Sim. O combo com os 5 sabores é a melhor forma de provar tudo e descobrir seu favorito."
+  }
+];
+---
+
+<section class="faq-section" id="faq">
+  <h2 class="faq-title">Dúvidas frequentes</h2>
+
+  <div class="faq-carousel-mask">
+    <div class="faq-carousel">
+      
+      <!-- Original Set -->
+      <div class="faq-set">
+        {faqs.map(f => (
+          <div class="faq-item">
+            <span class="faq-number">{f.number}</span>
+            <h3 class="faq-question">{f.question}</h3>
+            <p class="faq-answer">{f.answer}</p>
+          </div>
+        ))}
+      </div>
+
+      <!-- Clones (Para Loop Infinito em telas Ultra-Wide) -->
+      <div class="faq-set" aria-hidden="true">
+        {faqs.map(f => (
+          <div class="faq-item">
+            <span class="faq-number">{f.number}</span>
+            <h3 class="faq-question">{f.question}</h3>
+            <p class="faq-answer">{f.answer}</p>
+          </div>
+        ))}
+      </div>
+      <div class="faq-set" aria-hidden="true">
+        {faqs.map(f => (
+          <div class="faq-item">
+            <span class="faq-number">{f.number}</span>
+            <h3 class="faq-question">{f.question}</h3>
+            <p class="faq-answer">{f.answer}</p>
+          </div>
+        ))}
+      </div>
+      <div class="faq-set" aria-hidden="true">
+        {faqs.map(f => (
+          <div class="faq-item">
+            <span class="faq-number">{f.number}</span>
+            <h3 class="faq-question">{f.question}</h3>
+            <p class="faq-answer">{f.answer}</p>
+          </div>
+        ))}
+      </div>
+      <div class="faq-set" aria-hidden="true">
+        {faqs.map(f => (
+          <div class="faq-item">
+            <span class="faq-number">{f.number}</span>
+            <h3 class="faq-question">{f.question}</h3>
+            <p class="faq-answer">{f.answer}</p>
+          </div>
+        ))}
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script src="../js/faq.js"></script>

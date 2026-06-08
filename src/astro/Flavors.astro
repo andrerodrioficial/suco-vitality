@@ -1,0 +1,91 @@
+---
+import '../css/flavors.css';
+
+import videoAbacaxi from '../../Assets/Videos/Abacaxi.mp4';
+import videoCoco from '../../Assets/Videos/Côco.mp4';
+import videoManga from '../../Assets/Videos/Manga.mp4';
+import videoBanana from '../../Assets/Videos/Banana.mp4';
+import videoMorango from '../../Assets/Videos/Morango.mp4';
+
+const flavors = [
+  {
+    name: 'Abacaxi',
+    video: videoAbacaxi,
+    subtitle: 'Refrescante, ácido na medida e tropical.',
+    text: 'Abacaxi maduro, aroma intenso e frescor imediato. Perfeito para começar o dia ou gelar a tarde.'
+  },
+  {
+    name: 'Côco',
+    video: videoCoco,
+    subtitle: 'Cremoso, leve e naturalmente hidratante.',
+    text: 'Côco suave, toque adocicado e sensação de praia. Ideal para calor, pós-treino e pausas leves.'
+  },
+  {
+    name: 'Manga',
+    video: videoManga,
+    subtitle: 'Denso, doce e com cara de fruta madura.',
+    text: 'Manga encorpada, perfume tropical e doçura natural. Um gole cheio para matar a vontade de doce.'
+  },
+  {
+    name: 'Banana',
+    video: videoBanana,
+    subtitle: 'Maciez, energia e sabor que sustenta.',
+    text: 'Banana cremosa, suave e confortável. Combina com manhã corrida, pré-treino ou lanche reforçado.'
+  },
+  {
+    name: 'Morango',
+    video: videoMorango,
+    subtitle: 'Vibrante, fresco e levemente adocicado.',
+    text: 'Morango fresco, cor real e final delicado. Um sabor alegre para quem gosta de fruta marcante.'
+  }
+];
+---
+
+<section class="flavors-section" id="sabores">
+  <div class="flavors-header">
+    <span class="flavors-tag">Conheça os sabores</span>
+    <h2 class="flavors-title">Cinco sabores que fazem você sentir o sabor de fruta de verdade.</h2>
+  </div>
+
+  <div class="flavors-carousel-mask">
+    <div class="flavors-carousel">
+      
+      <!-- Original Set -->
+      <div class="flavor-set">
+        {flavors.map(f => (
+          <div class="flavor-card">
+            <div class="flavor-video-wrapper">
+              <video src={f.video} loop muted playsinline preload="none" class="flavor-video"></video>
+            </div>
+            <div class="flavor-content">
+              <h3 class="flavor-name">{f.name}</h3>
+              <hr class="flavor-divider" />
+              <h4 class="flavor-subtitle">{f.subtitle}</h4>
+              <p class="flavor-text">{f.text}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <!-- Clone Set (Para o Loop Infinito) -->
+      <div class="flavor-set" aria-hidden="true">
+        {flavors.map(f => (
+          <div class="flavor-card">
+            <div class="flavor-video-wrapper">
+              <video src={f.video} loop muted playsinline preload="none" class="flavor-video"></video>
+            </div>
+            <div class="flavor-content">
+              <h3 class="flavor-name">{f.name}</h3>
+              <hr class="flavor-divider" />
+              <h4 class="flavor-subtitle">{f.subtitle}</h4>
+              <p class="flavor-text">{f.text}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+
+    </div>
+  </div>
+
+  <script src="../js/flavors.js"></script>
+</section>

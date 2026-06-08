@@ -1,0 +1,55 @@
+---
+import { Image } from 'astro:assets';
+import '../css/footer.css';
+
+import imgLogo from '../../Assets/Imagens/Logo.svg';
+import iconYoutube from '../../Assets/Imagens/icon_youtube.svg';
+import iconInstagram from '../../Assets/Imagens/icon_instagram.svg';
+import iconWhatsapp from '../../Assets/Imagens/icon_whatsapp.svg';
+import imgDevLogo from '../../Assets/Imagens/andre_dev_logo.png';
+---
+
+<footer class="footer-section">
+  <div class="footer-container">
+    <div class="footer-header">
+      <a href="#" aria-label="Voltar ao topo" class="footer-logo-link">
+        <img src={imgLogo.src} alt="Vitality Logo" class="footer-logo" />
+      </a>
+      
+      <div class="footer-social">
+        <a href="#" class="footer-social-link" aria-label="YouTube">
+          <img src={iconYoutube.src} alt="" class="footer-social-icon" />
+        </a>
+        <a href="#" class="footer-social-link" aria-label="Instagram">
+          <img src={iconInstagram.src} alt="" class="footer-social-icon" />
+        </a>
+        <a href="#" class="footer-social-link" aria-label="WhatsApp">
+          <img src={iconWhatsapp.src} alt="" class="footer-social-icon" />
+        </a>
+      </div>
+    </div>
+
+    <hr class="footer-divider" />
+
+    <div class="footer-bottom">
+      <div class="footer-bottom-left">
+        <nav class="footer-links">
+          <a href="#" class="footer-link">Políticas de Privacidade</a>
+          <a href="#" class="footer-link">Política de Cookies</a>
+          <a href="#" class="footer-link">Termos de Uso</a>
+        </nav>
+
+        <div class="footer-contact">
+          <span class="footer-contact-email">contato@vitality.com.br</span>
+          <span class="footer-copyright">© 2026 Vitality. Todos os direitos reservados.</span>
+        </div>
+      </div>
+      
+      <div class="footer-bottom-right">
+        <a href="https://andredev.com.br" target="_blank" rel="noopener noreferrer" aria-label="Desenvolvido por AndréDev">
+          <Image src={imgDevLogo} alt="AndréDev Logo" class="footer-dev-logo" />
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>

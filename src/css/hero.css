@@ -1,0 +1,147 @@
+/* Estilos Específicos para a Hero Section */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  z-index: 0;
+  background-color: var(--neutral-50);
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Cria um véu gradiente do topo para baixo para melhorar a legibilidade da logo e do texto */
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(250, 250, 249, 0.95) 0%, rgba(250, 250, 249, 0.6) 30%, transparent 60%);
+  z-index: 1;
+}
+
+.hero-bg-img {
+  width: 100%;
+  height: 100%; 
+  object-fit: cover;
+  object-position: center 15%; /* Um leve ajuste para subir as frutas minimamente, mas preservando o abacaxi no topo */
+}
+
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+  padding: 152px 24px 80px; /* 152px top (80px orig + 72px navbar), 24px sides, 80px bottom */
+  z-index: 2;
+  position: relative;
+  flex-grow: 1;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+  max-width: 1034px;
+}
+
+.hero-tags {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tag {
+  background-color: var(--neutral-50);
+  border: 2px solid var(--neutral-300);
+  color: var(--neutral-600);
+  padding: 8px 12px;
+  border-radius: 12px;
+  font-family: var(--font-family-base);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.hero-title {
+  font-family: var(--font-family-heading);
+  font-size: 56px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--neutral-900);
+  max-width: 1034px;
+}
+
+.hero-subtitle {
+  font-family: var(--font-family-base);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--neutral-600);
+  max-width: 650px;
+  margin-bottom: 12px;
+}
+
+.hero-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  background-color: var(--primary-600);
+  border: 2px solid var(--primary-500);
+  color: var(--primary-50);
+  border-radius: 999px;
+  font-family: var(--font-family-base);
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.hero-cta:hover {
+  background-color: #438700;
+  transform: translateY(-2px);
+}
+
+/* Responsividade Mobile e Tablet */
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 48px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 36px;
+  }
+  .hero-subtitle {
+    font-size: 18px;
+  }
+  .hero-container {
+    padding: 132px 16px 60px; /* Compensando navbar no mobile */
+  }
+  .hero-cta-wrapper {
+    width: 100%;
+  }
+  .hero-cta {
+    font-size: 18px;
+    padding: 16px 20px; /* Aumenta a área de toque no mobile */
+    width: 100%; /* Fill content na largura */
+  }
+  .hero-bg-img {
+    height: 130%; /* Afasta as frutas no mobile */
+    object-position: center top; /* Mantém a âncora no topo no mobile para não subir demais */
+  }
+}

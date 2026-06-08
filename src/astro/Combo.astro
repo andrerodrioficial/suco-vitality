@@ -1,0 +1,83 @@
+---
+import { Image } from 'astro:assets';
+import '../css/combo.css';
+
+import imgLogo from '../../Assets/Imagens/Logo.svg';
+import imgSimbolo from '../../Assets/Imagens/Simbolo.svg';
+import av1 from '../../Assets/Imagens/avatars/avatar1.png';
+import av2 from '../../Assets/Imagens/avatars/avatar2.png';
+import av3 from '../../Assets/Imagens/avatars/avatar3.png';
+import av4 from '../../Assets/Imagens/avatars/avatar4.png';
+import av5 from '../../Assets/Imagens/avatars/avatar5.png';
+import av6 from '../../Assets/Imagens/avatars/avatar6.png';
+import av7 from '../../Assets/Imagens/avatars/avatar7.png';
+---
+
+<section class="combo-section" id="comprar">
+  <div class="combo-container">
+    <h2 class="combo-main-title scroll-reveal">Escolha seu sabor Vitality e transforme sua pausa em fruta de verdade.</h2>
+
+    <div class="combo-grid">
+      <!-- Linha 1 -->
+      <!-- Card O que vem -->
+      <div class="combo-card combo-card-primary combo-info-card">
+        <img src={imgSimbolo.src} alt="" class="combo-watermark" />
+        <div class="combo-info-content">
+          <img src={imgLogo.src} alt="Vitality Logo" class="combo-logo" />
+          <h3 class="combo-card-title">O que vem no combo</h3>
+          <div class="combo-list">
+            <span>Pack com 5 sabores</span>
+            <span>5 sabores Vitality</span>
+            <span>Fruta de verdade e sabor encorpado</span>
+            <span>Sem adição de açúcar</span>
+            <span>Pronto para beber bem gelado</span>
+            <span>Entrega rápida</span>
+            <span>Promoções para combos</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card CTA -->
+      <div class="combo-card combo-card-primary combo-cta-card">
+        <div class="combo-special-tag-wrapper">
+          <span class="combo-special-tag">Oferta especial Vitality</span>
+        </div>
+        <p class="combo-cta-subtitle">Combo degustação:</p>
+        <h3 class="combo-cta-title">Leve os 5</h3>
+        <p class="combo-cta-desc">Os 5 sabores em um pedido</p>
+        <a href="#" class="combo-btn">Comprar combo</a>
+        <p class="combo-btn-note">Compra segura e envio rápido</p>
+      </div>
+
+      <!-- Linha 2 -->
+      <!-- Card Satisfação -->
+      <div class="combo-card combo-card-secondary">
+        <h3 class="combo-sec-title">Satisfação em primeiro lugar</h3>
+        <p class="combo-sec-desc">A Vitality foi pensada para caber na rotina: sabores fáceis de amar, prontos para gelar e servir.</p>
+      </div>
+
+      <!-- Card Compra Segura -->
+      <div class="combo-card combo-card-secondary">
+        <h3 class="combo-sec-title">Compra segura</h3>
+        <p class="combo-sec-desc">Pagamento protegido, pedido confirmado na hora e suporte para acompanhar sua compra.</p>
+      </div>
+    </div>
+
+    <!-- Avatares na Horizontal -->
+    <div class="combo-social">
+      <div class="combo-avatars">
+        <Image src={av1} alt="Avatar 1" class="combo-avatar" style="z-index: 7;" />
+        <Image src={av2} alt="Avatar 2" class="combo-avatar" style="z-index: 6;" />
+        <Image src={av3} alt="Avatar 3" class="combo-avatar" style="z-index: 5;" />
+        <Image src={av4} alt="Avatar 4" class="combo-avatar" style="z-index: 4;" />
+        <Image src={av5} alt="Avatar 5" class="combo-avatar" style="z-index: 3;" />
+        <Image src={av6} alt="Avatar 6" class="combo-avatar" style="z-index: 2;" />
+        <Image src={av7} alt="Avatar 7" class="combo-avatar" style="z-index: 1;" />
+      </div>
+      <div class="combo-social-text">
+        <p class="combo-social-title">Seu próximo sabor está aqui.</p>
+        <p class="combo-social-subtitle">Já Somos Milhares<br/>de Vitality lovers</p>
+      </div>
+    </div>
+  </div>
+</section>
